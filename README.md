@@ -33,7 +33,7 @@ My long-term goal is to **develop digital tools that improve urban planning, inf
 
 🔹 **Backend Craftsmanship (60%)** — Building clean, scalable APIs and robust data models  
 🔹 **Infrastructure & DevOps (40%)** — Learning Docker, CI/CD, and Kubernetes fundamentals  
-🔹 **Capstone Project:** [`City Reporter`](https://github.com/jhude51/urban-issue-api) — an open API for managing urban infrastructure issues  
+🔹 **Capstone Project:** [`Urban Issue API`](https://github.com/jhude51/urban-issue-api) — an open API for managing urban infrastructure issues  
 
 ---
 
