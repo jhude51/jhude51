@@ -33,7 +33,7 @@ My long-term goal is to **develop digital tools that improve urban planning, inf
 
 🔹 **Backend Craftsmanship (60%)** — Building clean, scalable APIs and robust data models  
 🔹 **Infrastructure & DevOps (40%)** — Learning Docker, CI/CD, and Kubernetes fundamentals  
-🔹 **Capstone Project:** [`City Reporter`](https://github.com/Jhude51/city-reporter) — an open API for managing urban infrastructure issues  
+🔹 **Capstone Project:** [`City Reporter`](https://github.com/jhude51/urban-issue-api) — an open API for managing urban infrastructure issues  
 
 ---
 
@@ -53,8 +53,8 @@ My long-term goal is to **develop digital tools that improve urban planning, inf
 ### 📌 Pinned Project Highlights
 
 <p align="center">
-  <a href="https://github.com/Jhude51/city-reporter">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jhude51&repo=city-reporter&theme=transparent&hide_border=true" />
+  <a href="https://github.com/Jhude51/urban-issue-api">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jhude51&repo=urban-issue-api&theme=transparent&hide_border=true" />
   </a>
   <a href="https://github.com/Jhude51/devops-sandbox">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jhude51&repo=devops-sandbox&theme=transparent&hide_border=true" />
@@ -71,7 +71,7 @@ My long-term goal is to **develop digital tools that improve urban planning, inf
 
 ### 🗓️ Now (October 2025)
 
-- 🧱 Building: `city-reporter` — a community-driven urban issue reporting API  
+- 🧱 Building: `urban-issue-api` — a community-driven urban issue reporting API  
 - 📚 Learning: Django REST Framework advanced topics, Redis caching, Docker Compose  
 - ⚙️ Exploring: Kubernetes fundamentals and GitHub Actions automation  
 - 🎯 Goal: Prepare for entry-level backend roles by creating scalable, production-ready systems  
